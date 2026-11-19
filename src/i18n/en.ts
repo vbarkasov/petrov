@@ -4,7 +4,7 @@ export const en: UI = {
   meta: {
     title: 'Konstantin Petrov — Senior Front-end Developer',
     description:
-      'Portfolio and resumes of Konstantin Petrov: senior frontend developer with 16 years of experience. Vue 3, Nuxt, React, Next.js, TypeScript, SPA and SSR architecture. Remote, UTC+3.',
+      'Portfolio and resumes of Konstantin Petrov: senior frontend developer. Vue 3, Nuxt, React, Next.js, TypeScript, SPA and SSR architecture. Remote, UTC+3.',
   },
   nav: {
     portfolio: 'Portfolio',
@@ -68,11 +68,11 @@ export const en: UI = {
   },
   variantDescriptions: {
     'senior-frontend':
-      '16 years of experience: SPA and SSR architecture, legacy migrations, performance, mentoring and CI/CD.',
+      'SPA and SSR architecture, legacy migrations, performance, mentoring and CI/CD.',
     'middle-frontend':
-      '16 years of experience: strong UI delivery with Vue and React, TypeScript, testing and teamwork.',
+      'strong UI delivery with Vue and React, TypeScript, testing and teamwork.',
     'middle-fullstack':
-      '16 years of experience: frontend core plus API integration — REST, WebSocket, basic PHP and Python.',
+      'frontend core plus API integration — REST, WebSocket, basic PHP and Python.',
   },
   focusLabels: {
     architecture: 'Architecture',

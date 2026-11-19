@@ -68,11 +68,11 @@ export const ru: UI = {
   },
   variantDescriptions: {
     'senior-frontend':
-      '16 лет опыта: архитектура SPA и SSR, легаси-миграции, производительность, менторство и CI/CD.',
+      'архитектура SPA и SSR, легаси-миграции, производительность, менторство и CI/CD.',
     'middle-frontend':
-      '16 лет опыта: сильная реализация интерфейсов на Vue и React, TypeScript, тесты и командная работа.',
+      'сильная реализация интерфейсов на Vue и React, TypeScript, тесты и командная работа.',
     'middle-fullstack':
-      '16 лет опыта: frontend-ядро плюс интеграция с API — REST, WebSocket, базовые PHP и Python.',
+      'frontend-ядро плюс интеграция с API — REST, WebSocket, базовые PHP и Python.',
   },
   focusLabels: {
     architecture: 'Архитектура',
