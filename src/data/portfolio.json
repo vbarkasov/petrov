@@ -452,20 +452,12 @@
       },
       "features": [
         {
-          "ru": "Актуальные курсы обмена",
-          "en": "Always up-to-date exchange rates"
-        },
-        {
-          "ru": "Минималистичный дизайн",
-          "en": "Minimalist design"
-        },
-        {
-          "ru": "Высокая скорость",
-          "en": "Fast performance"
+          "ru": "Автоматический расчёт суммы при актуальных курсах",
+          "en": "Automatic amount calculation at live rates"
         },
         {
           "ru": "Понятный интерфейс",
-          "en": "User-friendly interface"
+          "en": "Clear interface"
         }
       ],
       "timeText": {
@@ -547,16 +539,12 @@
       },
       "features": [
         {
-          "ru": "Интерактивные интерфейсы",
-          "en": "Interactive UI"
+          "ru": "Новые функции платформы управления персоналом",
+          "en": "New workforce management platform features"
         },
         {
-          "ru": "Адаптивная вёрстка",
-          "en": "Responsive layout"
-        },
-        {
-          "ru": "Минималистичный дизайн",
-          "en": "Minimalist design"
+          "ru": "Интерактивные экраны ключевых сценариев",
+          "en": "Interactive key screens"
         }
       ],
       "timeText": {
@@ -685,14 +673,6 @@
         {
           "ru": "Интерактивная фильтрация",
           "en": "Interactive filtering"
-        },
-        {
-          "ru": "Адаптивный интерфейс",
-          "en": "Responsive UI"
-        },
-        {
-          "ru": "Минималистичный дизайн",
-          "en": "Minimalist design"
         }
       ],
       "timeText": {
@@ -735,24 +715,12 @@
       },
       "features": [
         {
-          "ru": "Быстрая загрузка",
-          "en": "Fast loading"
+          "ru": "Галерея проектов",
+          "en": "Project gallery"
         },
         {
-          "ru": "Простая структура",
-          "en": "Simple structure"
-        },
-        {
-          "ru": "Удобная навигация",
-          "en": "Convenient navigation"
-        },
-        {
-          "ru": "Адаптивная вёрстка",
-          "en": "Responsive layout"
-        },
-        {
-          "ru": "Минималистичный дизайн",
-          "en": "Minimalist design"
+          "ru": "Исходный код открыт на GitHub",
+          "en": "Source code open on GitHub"
         }
       ],
       "timeText": {
