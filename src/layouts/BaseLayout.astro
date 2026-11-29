@@ -21,7 +21,7 @@ const name = pick(profile.name, locale);
 const pageTitle = title ? `${title} — ${name}` : ui.meta.title;
 const metaDescription = description ?? ui.meta.description;
 
-const site = Astro.site ?? new URL('https://vbarkasov.github.io');
+const site = Astro.site ?? new URL('https://petrovdev.ru');
 const base = import.meta.env.BASE_URL.replace(/\/+$/, '');
 const current = Astro.url.pathname;
 const other: Locale = locale === 'ru' ? 'en' : 'ru';

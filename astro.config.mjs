@@ -3,8 +3,8 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://vbarkasov.github.io',
-  base: '/petrov/',
+  site: 'https://petrovdev.ru',
+  base: '/',
   output: 'static',
   integrations: [sitemap()],
   vite: {
