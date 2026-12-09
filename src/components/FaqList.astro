@@ -1,0 +1,30 @@
+---
+import type { Locale, ServiceFaqItem } from '../types/content';
+import { pick } from '../lib/paths';
+
+interface Props {
+  items: ServiceFaqItem[];
+  locale: Locale;
+}
+
+const { items, locale } = Astro.props;
+---
+
+<div class="grid gap-3">
+  {items.map((item) => (
+    <details class="group rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900/60">
+      <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 text-sm font-semibold text-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-500 dark:text-white [&::-webkit-details-marker]:hidden">
+        <span>{pick(item.question, locale)}</span>
+        <span
+          class="shrink-0 text-lg leading-none text-emerald-600 transition group-open:rotate-45 dark:text-emerald-400"
+          aria-hidden="true"
+        >
+          +
+        </span>
+      </summary>
+      <p class="px-5 pb-5 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+        {pick(item.answer, locale)}
+      </p>
+    </details>
+  ))}
+</div>

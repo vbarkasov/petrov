@@ -4,6 +4,8 @@ export interface UI {
     description: string;
   };
   nav: {
+    label: string;
+    services: string;
     portfolio: string;
     resumes: string;
     contacts: string;
@@ -16,6 +18,7 @@ export interface UI {
   };
   sections: {
     about: string;
+    services: string;
     resumes: string;
     portfolio: string;
     achievements: string;
@@ -67,6 +70,31 @@ export interface UI {
   focusLabels: Record<string, string>;
   contactIntro: string;
   resumeNote: string;
+  services: {
+    metaTitle: string;
+    metaDescription: string;
+    eyebrow: string;
+    title: string;
+    lead: string;
+    ctaPrimary: string;
+    ctaSecondary: string;
+    includes: string;
+    details: string;
+    cases: string;
+    viewPortfolio: string;
+    priceLabel: string;
+    timelineLabel: string;
+    teaserLead: string;
+    teaserCta: string;
+    processTitle: string;
+    processLead: string;
+    faqTitle: string;
+    faqLead: string;
+    ctaTitle: string;
+    ctaLead: string;
+    ctaButton: string;
+    backHome: string;
+  };
   notFound: {
     title: string;
     text: string;

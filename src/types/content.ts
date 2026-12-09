@@ -55,7 +55,6 @@ export interface Project {
   images?: string[];
 }
 
-
 export interface LocalizedText {
   ru: string;
   en: string;
@@ -131,4 +130,43 @@ export interface VariantsFile {
   schemaVersion: number;
   defaultLocale: Locale;
   variants: ResumeVariant[];
+}
+
+export interface ServiceDirection {
+  id: string;
+  title: Localized;
+  description: Localized;
+}
+
+export interface ServiceItem {
+  id: string;
+  order: number;
+  title: Localized;
+  tagline: Localized;
+  description: Localized;
+  priceFrom: Localized;
+  timeline: Localized;
+  includes: Localized[];
+  directions?: ServiceDirection[];
+  note?: Localized;
+  relatedProjects: string[];
+}
+
+export interface ServiceProcessStep {
+  id: string;
+  title: Localized;
+  description: Localized;
+}
+
+export interface ServiceFaqItem {
+  id: string;
+  question: Localized;
+  answer: Localized;
+}
+
+export interface ServicesFile {
+  schemaVersion: number;
+  items: ServiceItem[];
+  process: ServiceProcessStep[];
+  faq: ServiceFaqItem[];
 }

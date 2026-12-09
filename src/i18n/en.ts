@@ -7,6 +7,8 @@ export const en: UI = {
       'Portfolio and resumes of Konstantin Petrov: senior frontend developer. Vue 3, Nuxt, React, Next.js, TypeScript, SPA and SSR architecture. Remote, UTC+3.',
   },
   nav: {
+    label: 'Navigation',
+    services: 'Services',
     portfolio: 'Portfolio',
     resumes: 'Resumes',
     contacts: 'Contacts',
@@ -19,6 +21,7 @@ export const en: UI = {
   },
   sections: {
     about: 'About',
+    services: 'Services',
     resumes: 'Resumes',
     portfolio: 'Portfolio',
     achievements: 'Key achievements',
@@ -94,6 +97,35 @@ export const en: UI = {
     'Open to opportunities and interesting projects. Work format — remote, UTC+3 (Moscow time).',
   resumeNote:
     'Three resume variants with a different emphasis: architecture and leadership, strong UI delivery, or frontend-heavy full-stack. All are based on the same experience — pick the one that fits your role.',
+  services: {
+    metaTitle: 'Website, online store, CRM and ERP development',
+    metaDescription:
+      'Business-card websites, online stores, CRM and ERP built end to end: structure, design, development, integrations and launch. Prices from $250.',
+    eyebrow: 'Services',
+    title: 'Websites, online stores and business systems — from idea to launch',
+    lead: 'Full cycle: structure, design, development, integrations and launch. 16 years in development, projects in the portfolio.',
+    ctaPrimary: 'Discuss a project',
+    ctaSecondary: 'View portfolio',
+    includes: "What's included",
+    details: 'Learn more',
+    cases: 'Similar projects',
+    viewPortfolio: 'View in portfolio',
+    priceLabel: 'Price',
+    timelineLabel: 'Timeline',
+    teaserLead:
+      'Three services with clear prices and timelines: from a business-card site to CRM and ERP.',
+    teaserCta: 'All services and prices',
+    processTitle: 'How I work',
+    processLead:
+      'Five clear stages — you always know what is happening and what comes next.',
+    faqTitle: 'Frequently asked questions',
+    faqLead: "Didn't find an answer? Write to me and I'll reply personally.",
+    ctaTitle: 'Tell me about your task',
+    ctaLead:
+      'A short brief is enough to get a timeline and a quote. No obligations.',
+    ctaButton: 'Get in touch',
+    backHome: 'Back home',
+  },
   notFound: {
     title: 'Page not found',
     text: 'The link may be outdated or contain a typo.',

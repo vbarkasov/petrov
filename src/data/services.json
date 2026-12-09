@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "business-card-site",
+      "order": 1,
+      "title": {
+        "ru": "Сайт-визитка",
+        "en": "Business-card website"
+      },
+      "tagline": {
+        "ru": "Сайт, который вызывает доверие с первого экрана",
+        "en": "A website that earns trust from the first screen"
+      },
+      "description": {
+        "ru": "Компактный сайт для эксперта или небольшой компании: услуги, кейсы, контакты и форма заявки. Быстро грузится, аккуратно выглядит на телефоне и легко обновляется без разработчика.",
+        "en": "A compact website for an expert or a small company: services, cases, contacts and an enquiry form. Loads fast, looks clean on mobile and is easy to update without a developer."
+      },
+      "priceFrom": {
+        "ru": "от 20 000 ₽",
+        "en": "from $250"
+      },
+      "timeline": {
+        "ru": "от 3 дней",
+        "en": "from 3 days"
+      },
+      "includes": [
+        {
+          "ru": "Готовое современное оформление, адаптированное под ваш бренд — без месяцев согласований",
+          "en": "Ready-made modern design tailored to your brand — no months of back-and-forth"
+        },
+        {
+          "ru": "Структура и тексты под ваш оффер",
+          "en": "Structure and copy built around your offer"
+        },
+        {
+          "ru": "Форма заявки с уведомлением в Telegram или на почту",
+          "en": "Enquiry form with Telegram or email notifications"
+        },
+        {
+          "ru": "Базовое SEO и мобильная версия",
+          "en": "Basic SEO and mobile layout"
+        },
+        {
+          "ru": "Русская и английская версии, тёмная тема",
+          "en": "Russian and English versions, dark theme"
+        }
+      ],
+      "note": {
+        "ru": "В базовый пакет входят готовое оформление и ваши материалы. Полностью индивидуальный дизайн с нуля — отдельно. Срок считается с момента получения материалов.",
+        "en": "The base package includes the ready-made design and your content. Fully custom design from scratch is quoted separately. The timeline starts once we have your content."
+      },
+      "relatedProjects": ["vbarkasov-portfolio-site"]
+    },
+    {
+      "id": "online-store",
+      "order": 2,
+      "title": {
+        "ru": "Интернет-магазин",
+        "en": "Online store"
+      },
+      "tagline": {
+        "ru": "Магазин, в котором не теряются заказы",
+        "en": "A store that never loses an order"
+      },
+      "description": {
+        "ru": "Витрина, каталог, карточка товара, корзина и оформление заказа. Запускаем быстро на готовой основе, а оплату, доставку и склад подключаем следующими этапами.",
+        "en": "Storefront, catalogue, product page, cart and checkout. We launch quickly on a proven foundation, then add payments, delivery and stock in the next stages."
+      },
+      "priceFrom": {
+        "ru": "от 40 000 ₽",
+        "en": "from $500"
+      },
+      "timeline": {
+        "ru": "от 1 недели",
+        "en": "from 1 week"
+      },
+      "includes": [
+        {
+          "ru": "Каталог с фильтрами и понятное оформление заказа",
+          "en": "Catalogue with filters and a clear checkout"
+        },
+        {
+          "ru": "Оплата, доставка, склад и аналитика — по этапам",
+          "en": "Payments, delivery, stock and analytics — delivered in stages"
+        },
+        {
+          "ru": "Быстро открывается на телефоне, товары находятся через поиск",
+          "en": "Fast on mobile, products are easy to find"
+        },
+        {
+          "ru": "Перенос товаров и запуск без остановки продаж",
+          "en": "Product migration and launch without stopping sales"
+        },
+        {
+          "ru": "Поддержка после запуска",
+          "en": "Support after launch"
+        }
+      ],
+      "note": {
+        "ru": "Стартовый пакет — витрина и каталог на готовой основе. Оплата, доставка и интеграции оцениваются отдельно.",
+        "en": "The starting package covers the storefront and catalogue on a ready-made foundation. Payments, delivery and integrations are quoted separately."
+      },
+      "relatedProjects": ["samotsvet", "fuel", "bagberry", "rootscience"]
+    },
+    {
+      "id": "crm-erp",
+      "order": 3,
+      "title": {
+        "ru": "CRM и ERP",
+        "en": "CRM and ERP"
+      },
+      "tagline": {
+        "ru": "Клиенты, заказы и склад — в одном окне",
+        "en": "Customers, orders and stock in one window"
+      },
+      "description": {
+        "ru": "Соберу систему под ваши процессы: клиенты и сделки, заказы, склад, документы и отчёты. Сотрудники работают в одном окне, а вы видите реальную картину бизнеса — без Excel и двойного ввода.",
+        "en": "I build a system around your processes: customers and deals, orders, stock, documents and reports. Your team works in one window, and you see the real picture — no spreadsheets, no double entry."
+      },
+      "priceFrom": {
+        "ru": "от 200 000 ₽",
+        "en": "from $2,500"
+      },
+      "timeline": {
+        "ru": "от 1 месяца",
+        "en": "from 1 month"
+      },
+      "directions": [
+        {
+          "id": "crm",
+          "title": {
+            "ru": "CRM — клиенты и продажи",
+            "en": "CRM — customers and sales"
+          },
+          "description": {
+            "ru": "Карточки клиентов, история общения, задачи и напоминания, воронка сделок, отчёты для руководителя.",
+            "en": "Customer profiles, communication history, tasks and reminders, a sales pipeline and reports for the owner."
+          }
+        },
+        {
+          "id": "erp",
+          "title": {
+            "ru": "ERP — склад, заказы и деньги",
+            "en": "ERP — stock, orders and money"
+          },
+          "description": {
+            "ru": "Остатки и резервы, заказы и статусы, документы и печатные формы, роли и права, перенос данных из Excel и 1С.",
+            "en": "Stock and reservations, orders and statuses, documents and printable forms, roles and permissions, data migration from spreadsheets and 1C."
+          }
+        }
+      ],
+      "includes": [
+        {
+          "ru": "Поэтапный запуск: сначала ядро, потом автоматизация",
+          "en": "Staged rollout: the core first, automation next"
+        },
+        {
+          "ru": "Сотрудники видят только свои разделы, действия фиксируются",
+          "en": "Each employee sees only their sections; every action is logged"
+        },
+        {
+          "ru": "Интеграции с 1С, оплатой, доставкой и мессенджерами",
+          "en": "Integrations with 1C, payments, delivery and messengers"
+        },
+        {
+          "ru": "Обучение команды и поддержка после сдачи",
+          "en": "Team training and support after handover"
+        }
+      ],
+      "note": {
+        "ru": "Базовая версия — ядро системы. Расширение и нестандартные интеграции оцениваются отдельно.",
+        "en": "The base version is the system core. Extensions and custom integrations are quoted separately."
+      },
+      "relatedProjects": ["skladolog", "crm", "crm-chat", "flower-erp"]
+    }
+  ],
+  "process": [
+    {
+      "id": "intro",
+      "title": {
+        "ru": "Знакомство",
+        "en": "Intro call"
+      },
+      "description": {
+        "ru": "30–40 минут: цели, процессы, ограничения. Итог — понятная задача и предварительная оценка.",
+        "en": "30–40 minutes: goals, processes, constraints. Outcome — a clear brief and a preliminary estimate."
+      }
+    },
+    {
+      "id": "plan",
+      "title": {
+        "ru": "План и смета",
+        "en": "Plan and quote"
+      },
+      "description": {
+        "ru": "Фиксируем объём, сроки и цену до старта. Вы понимаете, за что платите.",
+        "en": "We lock the scope, timeline and price before we start. You know exactly what you pay for."
+      }
+    },
+    {
+      "id": "design",
+      "title": {
+        "ru": "Дизайн и прототип",
+        "en": "Design and prototype"
+      },
+      "description": {
+        "ru": "Согласуем внешний вид и сценарии до написания кода.",
+        "en": "We agree on the look and user flows before any code is written."
+      }
+    },
+    {
+      "id": "build",
+      "title": {
+        "ru": "Разработка",
+        "en": "Development"
+      },
+      "description": {
+        "ru": "Демонстрация каждую неделю и правки по ходу — без сюрпризов в конце.",
+        "en": "Weekly demos and changes as we go — no surprises at the end."
+      }
+    },
+    {
+      "id": "launch",
+      "title": {
+        "ru": "Запуск и поддержка",
+        "en": "Launch and support"
+      },
+      "description": {
+        "ru": "Перенос данных, обучение команды и поддержка после запуска.",
+        "en": "Data migration, team training and support after launch."
+      }
+    }
+  ],
+  "faq": [
+    {
+      "id": "price",
+      "question": {
+        "ru": "От чего зависит цена?",
+        "en": "What determines the price?"
+      },
+      "answer": {
+        "ru": "От объёма: количество страниц и разделов, сложность оформления и интеграций. Точную смету даю после короткого брифа — до старта работ.",
+        "en": "The scope: the number of pages and sections, the complexity of design and integrations. I give an exact quote after a short brief, before any work starts."
+      }
+    },
+    {
+      "id": "timeline",
+      "question": {
+        "ru": "Сколько времени займёт проект?",
+        "en": "How long does a project take?"
+      },
+      "answer": {
+        "ru": "Визитка — от 3 дней, магазин — от недели, CRM и ERP — от месяца. Срок зависит от готовности материалов и скорости обратной связи.",
+        "en": "A business-card site from 3 days, a store from a week, CRM and ERP from a month. Timelines depend on content readiness and feedback speed."
+      }
+    },
+    {
+      "id": "stages",
+      "question": {
+        "ru": "Можно ли делать поэтапно?",
+        "en": "Can we build it in stages?"
+      },
+      "answer": {
+        "ru": "Да. Начинаем с главного, запускаем и расширяем по мере необходимости — так вы видите результат раньше и платите частями.",
+        "en": "Yes. We start with the essentials, launch, and expand as needed — you see results sooner and pay in stages."
+      }
+    },
+    {
+      "id": "existing",
+      "question": {
+        "ru": "У меня уже есть сайт или система. Можно доработать?",
+        "en": "I already have a website or a system. Can you improve it?"
+      },
+      "answer": {
+        "ru": "Да, работаю с существующими сайтами и системами: добавляю функции, ускоряю, переношу на современную основу. Сначала смотрю текущее состояние и говорю, что действительно стоит менять.",
+        "en": "Yes, I work with existing websites and systems: add features, improve speed, move to a modern foundation. I start by reviewing what you have and telling you what is really worth changing."
+      }
+    },
+    {
+      "id": "base-price",
+      "question": {
+        "ru": "Что входит в цену «от»?",
+        "en": "What does the “from” price include?"
+      },
+      "answer": {
+        "ru": "Базовый пакет — работающая версия с основными функциями. Всё, что выходит за его рамки — дополнительные страницы, интеграции, индивидуальный дизайн — оценивается отдельно и согласуется заранее.",
+        "en": "The base package is a working version with the core features. Anything beyond it — extra pages, integrations, custom design — is quoted separately and agreed in advance."
+      }
+    },
+    {
+      "id": "after-launch",
+      "question": {
+        "ru": "Что происходит после запуска?",
+        "en": "What happens after launch?"
+      },
+      "answer": {
+        "ru": "Остаюсь на связи: отвечаю на вопросы, помогаю с правками. Постоянное сопровождение обсуждаем отдельно.",
+        "en": "I stay in touch: answer questions and help with changes. Ongoing support is agreed separately."
+      }
+    },
+    {
+      "id": "contract",
+      "question": {
+        "ru": "Работаете по договору и NDA?",
+        "en": "Do you work under a contract and an NDA?"
+      },
+      "answer": {
+        "ru": "Да, оформляем договор; при необходимости подписываю NDA.",
+        "en": "Yes, we sign a contract, and an NDA when needed."
+      }
+    }
+  ]
+}

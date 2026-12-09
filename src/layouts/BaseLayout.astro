@@ -32,7 +32,7 @@ const altPath = current.startsWith(prefix)
 
 const canonical = new URL(current, site);
 const alternate = new URL(altPath, site);
-const defaultUrl = new URL(`${base}/ru/`, site);
+const defaultUrl = new URL(locale === 'ru' ? current : altPath, site);
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -40,8 +40,12 @@ const jsonLd = {
   name,
   jobTitle: jobTitle ?? profile.roles[locale][0],
   url: canonical.href,
-  email: profile.contacts.email.visible ? `mailto:${profile.contacts.email.value}` : undefined,
-  telephone: profile.contacts.phone.visible ? profile.contacts.phone.value : undefined,
+  email: profile.contacts.email.visible
+    ? `mailto:${profile.contacts.email.value}`
+    : undefined,
+  telephone: profile.contacts.phone.visible
+    ? profile.contacts.phone.value
+    : undefined,
   sameAs: [profile.contacts.github.url, profile.contacts.telegram.url],
   address: {
     '@type': 'PostalAddress',
