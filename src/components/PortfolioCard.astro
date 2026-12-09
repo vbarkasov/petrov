@@ -21,14 +21,13 @@ const visibleTags = tags.slice(0, 3);
 const hiddenTags = tags.slice(3);
 ---
 
-<article
-  class="group relative flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/60 dark:hover:border-emerald-700"
->
+<article class="group relative flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/60 dark:hover:border-emerald-700">
   <button
     type="button"
     class="absolute inset-0 z-10 cursor-pointer rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-emerald-500"
     aria-label={`${title} — ${ui.labels.openPortfolio}`}
     data-portfolio-item
+    data-slug={item.slug}
     data-title={title}
     data-description={description}
     data-images={JSON.stringify(images)}
@@ -49,11 +48,15 @@ const hiddenTags = tags.slice(3);
     )}
   </div>
   <div class="flex flex-1 flex-col gap-1 p-5">
-    <h3 class="text-base font-semibold text-slate-900 dark:text-white">{title}</h3>
+    <h3 class="text-base font-semibold text-slate-900 dark:text-white">
+      {title}
+    </h3>
     <p class="text-sm text-slate-600 dark:text-slate-400">{description}</p>
     {item.timeText && (
       <div class="mt-auto flex items-end justify-between gap-3 pt-3">
-        <p class="font-mono text-xs text-slate-500 dark:text-slate-400">{item.timeText[locale]}</p>
+        <p class="font-mono text-xs text-slate-500 dark:text-slate-400">
+          {item.timeText[locale]}
+        </p>
         {tags.length > 0 && (
           <ul class="pointer-events-none relative z-20 ml-auto flex flex-wrap items-center justify-end gap-1">
             {visibleTags.map((tag) => (
@@ -98,7 +101,9 @@ const hiddenTags = tags.slice(3);
     event.stopPropagation();
     const card = button.closest('article');
     if (!card) return;
-    card.querySelectorAll('[data-tag-hidden]').forEach((tag) => tag.removeAttribute('hidden'));
+    card
+      .querySelectorAll('[data-tag-hidden]')
+      .forEach((tag) => tag.removeAttribute('hidden'));
     button.remove();
   });
 </script>

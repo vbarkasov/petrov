@@ -9,6 +9,8 @@ export interface UI {
     portfolio: string;
     resumes: string;
     contacts: string;
+    openMenu: string;
+    closeMenu: string;
   };
   hero: {
     greeting: string;

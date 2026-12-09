@@ -2,15 +2,14 @@
 import type { Locale, ServiceItem } from '../types/content';
 import { getUI } from '../i18n';
 import { getPortfolio } from '../lib/data';
-import { homePath, pick } from '../lib/paths';
+import { homePath, pick, withBase } from '../lib/paths';
 
 interface Props {
   item: ServiceItem;
   locale: Locale;
-  index: number;
 }
 
-const { item, locale, index } = Astro.props;
+const { item, locale } = Astro.props;
 const ui = getUI(locale);
 const home = homePath(locale);
 const title = pick(item.title, locale);
@@ -34,12 +33,7 @@ const cases = item.relatedProjects
 >
   <div class="grid gap-8 p-6 sm:p-8 lg:grid-cols-[minmax(0,1fr)_17rem]">
     <div>
-      <div class="flex items-baseline gap-3">
-        <span class="font-mono text-sm text-emerald-600 dark:text-emerald-400">
-          {String(index + 1).padStart(2, '0')}
-        </span>
-        <h2 class="text-2xl font-bold tracking-tight">{title}</h2>
-      </div>
+      <h2 class="text-2xl font-bold tracking-tight">{title}</h2>
       <p class="mt-2 text-lg font-medium text-slate-700 dark:text-slate-300">
         {tagline}
       </p>
@@ -85,27 +79,48 @@ const cases = item.relatedProjects
         </p>
       )}
 
-      {cases.length > 0 && (
-        <div class="mt-6 border-t border-slate-200 pt-5 dark:border-slate-800">
-          <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-            {ui.services.cases}
-          </h3>
-          <ul class="mt-2 flex flex-wrap gap-1.5">
-            {cases.map((project) => (
-              <li class="rounded-full border border-slate-200 px-2.5 py-0.5 text-xs text-slate-600 dark:border-slate-700 dark:text-slate-400">
-                {pick(project.title, locale)}
-              </li>
-            ))}
-          </ul>
-          <a
-            href={`${home}#portfolio`}
-            class="mt-3 inline-flex items-center gap-1 text-sm font-medium text-emerald-600 transition hover:text-emerald-500 dark:text-emerald-400 dark:hover:text-emerald-300"
-          >
-            {ui.services.viewPortfolio}
-            <span aria-hidden="true">→</span>
-          </a>
-        </div>
-      )}
+      <div class="mt-6 border-t border-slate-200 pt-5 dark:border-slate-800">
+        {cases.length > 0 && (
+          <>
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+              {ui.services.cases}
+            </h3>
+            <ul class="mt-3 grid auto-rows-fr gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {cases.map((project) => {
+                const projectTitle = pick(project.title, locale);
+                return (
+                  <li class="h-full">
+                    <a
+                      href={`${home}?project=${project.slug}#portfolio`}
+                      class="group flex h-full flex-col overflow-hidden rounded-xl border border-slate-200 bg-slate-50 transition hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-500 dark:border-slate-800 dark:bg-slate-950/40 dark:hover:border-emerald-700"
+                    >
+                      <img
+                        src={withBase(project.previewImage)}
+                        alt={projectTitle}
+                        loading="lazy"
+                        class="aspect-video w-full shrink-0 object-cover"
+                      />
+                      <span class="line-clamp-2 px-3 py-2.5 text-xs font-medium text-slate-700 group-hover:text-emerald-600 dark:text-slate-300 dark:group-hover:text-emerald-400">
+                        {projectTitle}
+                      </span>
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
+          </>
+        )}
+        <a
+          href={`${home}#portfolio`}
+          class:list={[
+            'inline-flex items-center gap-1 text-sm font-medium text-emerald-600 transition hover:text-emerald-500 dark:text-emerald-400 dark:hover:text-emerald-300',
+            { 'mt-4': cases.length > 0 },
+          ]}
+        >
+          {ui.services.viewPortfolio}
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
     </div>
 
     <aside class="flex flex-col gap-5 self-start rounded-2xl border border-emerald-200/70 bg-emerald-50/60 p-5 dark:border-emerald-500/20 dark:bg-emerald-500/5">

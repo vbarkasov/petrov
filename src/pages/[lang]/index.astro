@@ -158,8 +158,8 @@ const photoSrc = photo ? withBase(photo) : null;
     </div>
 
     <div class="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-      {services.map((service, index) => (
-        <ServiceCard item={service} locale={locale} index={index} />
+      {services.map((service) => (
+        <ServiceCard item={service} locale={locale} />
       ))}
     </div>
   </section>

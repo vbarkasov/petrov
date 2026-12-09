@@ -50,7 +50,7 @@
         "ru": "В базовый пакет входят готовое оформление и ваши материалы. Полностью индивидуальный дизайн с нуля — отдельно. Срок считается с момента получения материалов.",
         "en": "The base package includes the ready-made design and your content. Fully custom design from scratch is quoted separately. The timeline starts once we have your content."
       },
-      "relatedProjects": ["vbarkasov-portfolio-site"]
+      "relatedProjects": []
     },
     {
       "id": "online-store",
@@ -101,7 +101,7 @@
         "ru": "Стартовый пакет — витрина и каталог на готовой основе. Оплата, доставка и интеграции оцениваются отдельно.",
         "en": "The starting package covers the storefront and catalogue on a ready-made foundation. Payments, delivery and integrations are quoted separately."
       },
-      "relatedProjects": ["samotsvet", "fuel", "bagberry", "rootscience"]
+      "relatedProjects": ["samotsvet", "fuel", "bagberry"]
     },
     {
       "id": "crm-erp",
@@ -172,7 +172,7 @@
         "ru": "Базовая версия — ядро системы. Расширение и нестандартные интеграции оцениваются отдельно.",
         "en": "The base version is the system core. Extensions and custom integrations are quoted separately."
       },
-      "relatedProjects": ["skladolog", "crm", "crm-chat", "flower-erp"]
+      "relatedProjects": ["skladolog", "crm", "flower-erp"]
     }
   ],
   "process": [

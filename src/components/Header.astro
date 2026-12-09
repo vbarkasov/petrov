@@ -23,19 +23,16 @@ const photo = profile.photo;
 const photoSrc = photo ? withBase(photo) : null;
 
 const links = [
-  { href: servicesPath(locale), label: ui.nav.services, className: '' },
-  { href: `${home}#portfolio`, label: ui.nav.portfolio, className: '' },
-  {
-    href: `${home}#resumes`,
-    label: ui.nav.resumes,
-    className: 'hidden sm:inline-flex',
-  },
-  {
-    href: `${home}#contacts`,
-    label: ui.nav.contacts,
-    className: 'hidden sm:inline-flex',
-  },
+  { href: servicesPath(locale), label: ui.nav.services },
+  { href: `${home}#portfolio`, label: ui.nav.portfolio },
+  { href: `${home}#resumes`, label: ui.nav.resumes },
+  { href: `${home}#contacts`, label: ui.nav.contacts },
 ];
+
+const navLinkClass =
+  'rounded-full px-3 py-1.5 text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800/70 dark:hover:text-white';
+const mobileLinkClass =
+  'block rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 transition hover:bg-slate-200/70 hover:text-slate-900 dark:text-slate-200 dark:hover:bg-slate-800/70 dark:hover:text-white';
 ---
 
 <header class="no-print sticky top-0 z-50 border-b border-slate-200/80 bg-slate-50/85 backdrop-blur dark:border-slate-800/80 dark:bg-slate-950/85">
@@ -63,15 +60,12 @@ const links = [
       <span class="hidden text-sm font-semibold sm:block">{name}</span>
     </a>
 
-    <nav class="flex items-center gap-1 text-sm" aria-label={ui.nav.label}>
+    <nav
+      class="hidden items-center gap-1 text-sm md:flex"
+      aria-label={ui.nav.label}
+    >
       {links.map((link) => (
-        <a
-          href={link.href}
-          class:list={[
-            'rounded-full px-3 py-1.5 text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800/70 dark:hover:text-white',
-            link.className,
-          ]}
-        >
+        <a href={link.href} class={navLinkClass}>
           {link.label}
         </a>
       ))}
@@ -80,6 +74,71 @@ const links = [
     <div class="flex items-center gap-2">
       <LanguageSwitcher locale={locale} />
       <ThemeToggle locale={locale} />
+
+      <details class="group md:hidden" data-menu>
+        <summary
+          class="flex h-9 w-9 cursor-pointer list-none items-center justify-center rounded-full border border-slate-200 text-slate-600 transition hover:border-emerald-400 hover:text-emerald-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-500 dark:border-slate-800 dark:text-slate-300 dark:hover:border-emerald-500 dark:hover:text-emerald-400 [&::-webkit-details-marker]:hidden"
+          aria-label={ui.nav.openMenu}
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            class="h-5 w-5 group-open:hidden"
+            aria-hidden="true"
+          >
+            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            class="hidden h-5 w-5 group-open:block"
+            aria-hidden="true"
+          >
+            <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </summary>
+
+        <nav
+          class="absolute inset-x-0 top-full border-t border-slate-200 bg-slate-50 px-4 py-3 shadow-xl sm:px-6 dark:border-slate-800 dark:bg-slate-950"
+          aria-label={ui.nav.label}
+        >
+          <ul class="mx-auto max-w-6xl space-y-1">
+            {links.map((link) => (
+              <li>
+                <a href={link.href} class={mobileLinkClass} data-menu-link>
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </details>
     </div>
   </div>
 </header>
+
+<script is:inline>
+  (function () {
+    const menu = document.querySelector('[data-menu]');
+    if (!menu) return;
+    document.addEventListener('click', (event) => {
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      if (target.closest('[data-menu-link]')) {
+        menu.removeAttribute('open');
+        return;
+      }
+      if (!menu.open) return;
+      if (!menu.contains(target)) menu.removeAttribute('open');
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || !menu.open) return;
+      menu.removeAttribute('open');
+      menu.querySelector('summary')?.focus();
+    });
+  })();
+</script>

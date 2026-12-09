@@ -12,6 +12,8 @@ export const ru: UI = {
     portfolio: 'Портфолио',
     resumes: 'Резюме',
     contacts: 'Контакты',
+    openMenu: 'Открыть меню',
+    closeMenu: 'Закрыть меню',
   },
   hero: {
     greeting: 'Привет, я',
@@ -108,8 +110,8 @@ export const ru: UI = {
     ctaSecondary: 'Смотреть портфолио',
     includes: 'Что входит',
     details: 'Подробнее',
-    cases: 'Похожие проекты',
-    viewPortfolio: 'Смотреть в портфолио',
+    cases: 'Примеры выполненных работ',
+    viewPortfolio: 'Смотреть портфолио',
     priceLabel: 'Стоимость',
     timelineLabel: 'Срок',
     teaserLead:

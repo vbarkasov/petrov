@@ -12,6 +12,8 @@ export const en: UI = {
     portfolio: 'Portfolio',
     resumes: 'Resumes',
     contacts: 'Contacts',
+    openMenu: 'Open menu',
+    closeMenu: 'Close menu',
   },
   hero: {
     greeting: "Hi, I'm",
@@ -108,8 +110,8 @@ export const en: UI = {
     ctaSecondary: 'View portfolio',
     includes: "What's included",
     details: 'Learn more',
-    cases: 'Similar projects',
-    viewPortfolio: 'View in portfolio',
+    cases: 'Examples of completed work',
+    viewPortfolio: 'View portfolio',
     priceLabel: 'Price',
     timelineLabel: 'Timeline',
     teaserLead:
